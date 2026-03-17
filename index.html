@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <form action="#" method="post" novalidate>
+        <fieldset>
+            <legend>Novalidate Form</legend>
+        <label for="text">Full-Name : </label>
+        <input id="text" type="text" name="fullname" required minlength="3" maxlength="20">
+        <br>
+
+        <label for="email">Email : </label>
+        <input id="email" type="email" name="email" required autocomplete="email">
+        <br>
+
+        <label for="password">Password : </label>
+        <input id="password" type="password" name="password" required minlength="8">
+        <br>
+
+        <label for="phone">Phone : </label>
+        <input id="phone" type="tel" name="phone" placeholder="Enter your phone number.">
+        <br>
+
+        <label for="website">Website : </label>
+        <input id="website" type="url" name="url">
+        <br>
+
+        <label for="birthDate">Birth Date : </label>
+        <input id="birthDate" type="date" name="birthDate" min="1-1-1995" max="1-1-2006">
+        <br>
+
+        <p>Gender : </p>
+        <input id="female" type="radio" name="gender" value="female">
+        <label for="female">Female</label>
+        <br>
+        <input id="male" type="radio" name="gender" value="male">
+        <label for="male">Male</label>
+        <br>
+
+        <label for="check">NewsLetter</label>
+        <input id="check" type="checkbox" name="newsletter" value="subscribe">
+        <br>
+
+        <select name="country">
+            <option value="german">German</option>
+            <option value="egypt" selected>Egypt</option>
+            <option value="usa">USA</option>
+            <option value="england">England</option>
+        </select>
+        <br>
+
+        <input list="languages" name="langList">
+        <datalist id="languages">
+            <option value="chinese"></option>
+            <option value="german"></option>
+            <option value="english"></option>
+        </datalist>
+        <br>
+
+        <input type="submit">
+        <input type="reset">
+        </fieldset>
+    </form>
+</body>
+</html>
